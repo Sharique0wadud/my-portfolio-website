@@ -184,6 +184,16 @@ export default function Hero() {
             <div className="frame-tech-tag tag-node">Node.js</div>
           </div>
         </div>
+
+        {/* Scroll down mouse indicator */}
+        <div className="hero-scroll-indicator">
+          <a href="#about" onClick={(e) => scrollToSection(e, 'about')} aria-label="Scroll Down">
+            <span className="mouse-icon">
+              <span className="wheel" />
+            </span>
+            <span className="scroll-label">Scroll Down</span>
+          </a>
+        </div>
       </div>
     </section>
   );

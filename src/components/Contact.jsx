@@ -97,6 +97,15 @@ export default function Contact() {
                 <span className="info-value">Mon - Sat: 9:00 AM - 8:00 PM (IST)</span>
               </div>
             </div>
+
+            {/* Availability Status Card */}
+            <div className="availability-card glass-panel">
+              <div className="availability-pulse-dot" />
+              <div className="availability-info">
+                <span className="availability-status">Available for Internships, Freelance, & Collaborations</span>
+                <span className="availability-response">Average response time: &lt; 2 hours</span>
+              </div>
+            </div>
           </div>
 
           {/* Right Side: Form Display */}
